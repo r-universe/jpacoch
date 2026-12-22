@@ -1,5 +1,8 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
+	url = https://github.com/jpacoch/jpacoch.r-universe.dev
 	branch = HEAD
+[submodule "wkwadrans"]
+	path = wkwadrans
+	url = https://github.com/JPacoch/wkwadrans
+	subdir = packages/r
